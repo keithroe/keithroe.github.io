@@ -21,7 +21,11 @@ pub fn scrape() -> Vec<show::Show> {
     let mut shows = Vec::new();
 
     let url = "https://www.utahfirstamp.com/shows";
-    let html = util::get_html(url).unwrap();
+    //let html = util::get_html(url).unwrap();
+    let Ok(html) = util::get_html(url) else {
+        println!("\tWARNING: Failed to open '{}'", url);
+        return shows;
+    };
 
     for script_elmt in html.select(&scraper::Selector::parse("script").unwrap()) {
         if let Some(type_) = script_elmt.value().attr("type") {

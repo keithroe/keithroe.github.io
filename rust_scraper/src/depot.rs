@@ -31,7 +31,11 @@ pub fn scrape() -> Vec<show::Show> {
     //println!("{}-{}", year, month);
     loop {
         let url = format!("https://www.depotslc.com/shows?start={}", latest_date);
-        let html = util::get_html(&url).unwrap();
+        //let html = util::get_html(&url).unwrap();
+        let Ok(html) = util::get_html(&url) else {
+            println!("\tWARNING: Failed to open '{}'", url);
+            return shows;
+        };
 
         let mut page_event_count = 0;
         for script_elmt in html.select(&scraper::Selector::parse("script").unwrap()) {
