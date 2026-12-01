@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-11-30",
-    "artist": "A Mat and Savanna Christmas",
-    "venue": "eccles theater",
-    "city": "slc",
-    "url": "https://www.live-at-the-eccles.com/events/mat-savanna-shaw",
-    "date_created": "2026-07-14"
-  },
-  {
-    "date": "2026-11-30",
-    "artist": "Bodysnatcher - Hell Is Here, Hell Is Home Tour",
-    "venue": "metro music hall - all ages",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/4dvkme54nrbclfezazmbeeucaa",
-    "date_created": "2026-08-05"
-  },
-  {
-    "date": "2026-11-30",
-    "artist": "Merryweather",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/gk2oritprfdmfbhuyy4v4um2ee",
-    "date_created": "2026-09-03"
-  },
-  {
     "date": "2026-12-01",
     "artist": "A Killers Confession",
     "venue": "leatherheads sports bar",
@@ -825,6 +801,14 @@
   },
   {
     "date": "2026-12-11",
+    "artist": "Shecock, Cougar Gold, Nobel Pest, & Perfectly Flawed",
+    "venue": "aces high",
+    "city": "slc",
+    "url": "https://aceshighsaloon.com/event/shecock/",
+    "date_created": "2026-12-01"
+  },
+  {
+    "date": "2026-12-11",
     "artist": "Stonefed",
     "venue": "hog wallow",
     "city": "cottonwood",
@@ -1129,6 +1113,14 @@
   },
   {
     "date": "2026-12-17",
+    "artist": "Comedy Localized",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/jlboqsvekbd6vocxoa2u4iqlp4",
+    "date_created": "2026-12-01"
+  },
+  {
+    "date": "2026-12-17",
     "artist": "Reggae Thursday",
     "venue": "hog wallow",
     "city": "cottonwood",
@@ -1257,6 +1249,14 @@
   },
   {
     "date": "2026-12-19",
+    "artist": "Box Elder + Winter gear drive",
+    "venue": "the commonwealth room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1726766/box-elder-knuckles-dysregulation-tickets?skin=stateroom",
+    "date_created": "2026-12-01"
+  },
+  {
+    "date": "2026-12-19",
     "artist": "Captain Daniels & The Sunnybrook Sailors, Real Villains, Feral!Cat?Red!, & Gout",
     "venue": "aces high",
     "city": "slc",
@@ -1310,6 +1310,14 @@
     "city": "slc",
     "url": "https://liquidjoes.ticketsauce.com/e/oingo-boingo-former-members-dec19-m",
     "date_created": "2026-05-20"
+  },
+  {
+    "date": "2026-12-19",
+    "artist": "ROYAL BLISS",
+    "venue": "leatherheads sports bar",
+    "city": "draper",
+    "url": "https://www.24tix.com/events/pivesnlcjnddxot5s7tawgoqvq",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2026-12-19",
@@ -1430,6 +1438,14 @@
     "city": "slc",
     "url": "https://aceshighsaloon.com/event/dj-constable-nutt-dj-chump-malone/",
     "date_created": "2026-11-19"
+  },
+  {
+    "date": "2026-12-26",
+    "artist": "Giraffula & Friends: Not Another Holiday Party",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/ukqpkgmzffbnba2uiyhflrffk4",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2026-12-26",
@@ -1744,6 +1760,14 @@
     "date_created": "2026-01-09"
   },
   {
+    "date": "2027-01-08",
+    "artist": "The Discographers - Bowie Birthday Bash",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1705156/the-discographers-tickets?skin=stateroom",
+    "date_created": "2026-12-01"
+  },
+  {
     "date": "2027-01-09",
     "artist": "Championship Free Dance / Awards",
     "venue": "maverik center",
@@ -1782,6 +1806,14 @@
     "city": "slc",
     "url": "https://aceshighsaloon.com/event/madame-savage-the-unaffected/",
     "date_created": "2026-11-07"
+  },
+  {
+    "date": "2027-01-09",
+    "artist": "Melissa Chilinski",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "/axs.com/events/1707240/melissa-chilinski-tickets/promos/1251957?skin=stateroom&__cf_chl_tk=kHQ3PAU17ZTMlL__WWTKec5478Gec8DdTMjO6dq2s38-1796085161-1.0.1.1-0Xq32CU2rJEne5Kx8T3nMWarramFNWESaKgRR11E200",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2027-01-10",
@@ -1862,6 +1894,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/ffbeqr6cejdebcpk35hm4x5cgy",
     "date_created": "2026-11-17"
+  },
+  {
+    "date": "2027-01-14",
+    "artist": "Endless Sky",
+    "venue": "the dlc at quarters",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/vm6sjekzkva5na4tjrff2mimk4",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2027-01-14",
@@ -2001,6 +2041,14 @@
   },
   {
     "date": "2027-01-17",
+    "artist": "The Lucha Project",
+    "venue": "metro music hall - 21+",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/vid4hxjxwzggvgsngpgi5jrkum",
+    "date_created": "2026-12-01"
+  },
+  {
+    "date": "2027-01-17",
     "artist": "Wild Rumours - A Fleetwood Mac Experience",
     "venue": "the state room",
     "city": "slc",
@@ -2118,6 +2166,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1660155/whitey-morgan-the-78s-tickets?skin=stateroom",
     "date_created": "2026-10-15"
+  },
+  {
+    "date": "2027-01-23",
+    "artist": "An Evening with Brazuca Band",
+    "venue": "the dlc at quarters",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/ltm7gtolgbgujhfmitlifafvgy",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2027-01-23",
@@ -2336,6 +2392,14 @@
     "date_created": "2026-11-19"
   },
   {
+    "date": "2027-01-29",
+    "artist": "Willöh",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/cw2apn6kbzbp5ijjpieuazam3i",
+    "date_created": "2026-12-01"
+  },
+  {
     "date": "2027-01-30",
     "artist": "Angry Samoans",
     "venue": "aces high",
@@ -2481,6 +2545,14 @@
   },
   {
     "date": "2027-02-03",
+    "artist": "Rules Of Remorse",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/gpfbfvnnffanbdwggbaaawwdpy",
+    "date_created": "2026-12-01"
+  },
+  {
+    "date": "2027-02-03",
     "artist": "Satsang",
     "venue": "soundwell",
     "city": "slc",
@@ -2502,6 +2574,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1690577/big-richard-tickets?skin=stateroom",
     "date_created": "2026-11-11"
+  },
+  {
+    "date": "2027-02-04",
+    "artist": "Haunt Me",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/6gvdexitzfcx3phdh2ramcje6e",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2027-02-04",
@@ -2710,6 +2790,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/a2xpcsc74zbpnaowr4i7p2776a",
     "date_created": "2026-10-21"
+  },
+  {
+    "date": "2027-02-11",
+    "artist": "19 Miles Per Hour",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/h5cjxsjccred3kk3popgzqmawy",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2027-02-11",
@@ -3505,6 +3593,14 @@
   },
   {
     "date": "2027-03-13",
+    "artist": "Escape the Fate",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1723595/escape-the-fate-tickets",
+    "date_created": "2026-12-01"
+  },
+  {
+    "date": "2027-03-13",
     "artist": "Graham Barham",
     "venue": "soundwell",
     "city": "slc",
@@ -3622,6 +3718,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1695042/grace-potter-tickets",
     "date_created": "2026-11-11"
+  },
+  {
+    "date": "2027-03-19",
+    "artist": "SIDEQUEST",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1722468/sidequest-tickets",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2027-03-20",
@@ -3792,6 +3896,14 @@
     "date_created": "2026-07-02"
   },
   {
+    "date": "2027-03-26",
+    "artist": "Winyah",
+    "venue": "metro music hall - all ages",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/lt23sfmyzbdidczx7fgt2yt644",
+    "date_created": "2026-12-01"
+  },
+  {
     "date": "2027-03-27",
     "artist": "Dead Floyd - Night 2",
     "venue": "the state room",
@@ -3878,6 +3990,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1698247/the-altons-tickets?skin=stateroom",
     "date_created": "2026-11-18"
+  },
+  {
+    "date": "2027-04-01",
+    "artist": "Emily McDonald – Rewire Your Brain 2027 Tour",
+    "venue": "soundwell",
+    "city": "slc",
+    "url": "https://www.eventliveus.com/event/10630/emilymcdonald",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2027-04-01",
@@ -4054,6 +4174,14 @@
     "city": "west valley",
     "url": "https://www.ticketmaster.com/rocky-mountain-rodeo-challenge-built-by-west-valley-city-utah-04-09-2027/event/1E006571ABAF7B4C?utm_source=ubs_arenawebsite&utm_medium=organic_web&utm_campaign=ubs_events_calendar",
     "date_created": "2026-11-19"
+  },
+  {
+    "date": "2027-04-09",
+    "artist": "Saemore",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/j4tcdcq2uza6hfcnpfykwiwh6q",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2027-04-09",
@@ -4734,6 +4862,14 @@
     "city": "slc",
     "url": "https://www.eventliveus.com/event/10375/pradabagshawty",
     "date_created": "2026-06-04"
+  },
+  {
+    "date": "2027-06-04",
+    "artist": "Best Friends Forever",
+    "venue": "the salt shed",
+    "city": "chicago",
+    "url": "https://www.24tix.com/events/55jha7dkdzajrf7tv7s2cu5xvy",
+    "date_created": "2026-12-01"
   },
   {
     "date": "2027-06-05",
