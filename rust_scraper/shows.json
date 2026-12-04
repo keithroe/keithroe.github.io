@@ -1,109 +1,5 @@
 [
   {
-    "date": "2026-12-03",
-    "artist": "A Kurt Bestor Christmas",
-    "venue": "eccles theater",
-    "city": "slc",
-    "url": "https://www.live-at-the-eccles.com/events/kurt-bestor-christmas",
-    "date_created": "2026-11-18"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "CAMO",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/ged3dj4kunf2pia5l34pmnomou",
-    "date_created": "2026-11-13"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "DCW Barfites",
-    "venue": "liquid joes",
-    "city": "slc",
-    "url": "https://liquidjoes.ticketsauce.com/e/dcw-barfites-7",
-    "date_created": "2026-11-29"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "Daddy the Clown's Hideous Display of Narcissism",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/yffdlzktzjctppf4igryq5wz6m",
-    "date_created": "2026-09-18"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "Eminent Sol \"10th Anniversary of SWAY\"",
-    "venue": "velour live music gallery",
-    "city": "provo",
-    "url": "https://www.24tix.com/events/lwqgvtahjfgcplleyq3x3wr7jq",
-    "date_created": "2026-11-20"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "Every Single Time",
-    "venue": "the dlc at quarters",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/hy5n2pjsazawja72nmktt7eqhq",
-    "date_created": "2026-10-08"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "Exhumed, Jarhead Fertilizer, Savage Master, & Molder",
-    "venue": "aces high",
-    "city": "slc",
-    "url": "https://aceshighsaloon.com/event/exhumed-jarhead-fertilizer-savage-master-mulder/",
-    "date_created": "2026-08-15"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "FATHER OF PEACE",
-    "venue": "metro music hall - all ages",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/2q2j2isw7jeeham7svzyz5ejm4",
-    "date_created": "2026-06-24"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "Kurt Bestor",
-    "venue": "eccles theater",
-    "city": "slc",
-    "url": "https://www.live-at-the-eccles.com/events/kurt-bestor-christmas",
-    "date_created": "2026-07-14"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "Maximum Unlimited",
-    "venue": "the urban lounge",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/5p5upgucx5a4bmrp3ex2z4xfhq",
-    "date_created": "2026-09-29"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "Reggae Thursday",
-    "venue": "hog wallow",
-    "city": "cottonwood",
-    "url": "https://thehogwallow.com/music/live/rgt26121.html",
-    "date_created": "2026-10-17"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "Sun Divide",
-    "venue": "hog wallow",
-    "city": "cottonwood",
-    "url": "https://thehogwallow.com/music/live/rgt26121.html",
-    "date_created": "2026-11-29"
-  },
-  {
-    "date": "2026-12-03",
-    "artist": "Whitechapel - 20th Anniversary Tour",
-    "venue": "the union",
-    "city": "slc",
-    "url": "https://theunioneventcenter.com/upcomingevents/whitechapel",
-    "date_created": "2026-06-10"
-  },
-  {
     "date": "2026-12-04",
     "artist": "AJ McLean",
     "venue": "the complex",
@@ -449,6 +345,14 @@
   },
   {
     "date": "2026-12-07",
+    "artist": "Lounge Night",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/yhme3rnoebe43c5gb7ygvxbvmu",
+    "date_created": "2026-12-04"
+  },
+  {
+    "date": "2026-12-07",
     "artist": "Mexican Hockey",
     "venue": "kilby court",
     "city": "slc",
@@ -558,6 +462,14 @@
     "city": "cottonwood",
     "url": "https://thehogwallow.com/music/live/max-steele1566.html",
     "date_created": "2026-11-13"
+  },
+  {
+    "date": "2026-12-09",
+    "artist": "Mood Ring Records Night",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/hlmjgzuhojdp7ptwnk4yg66s4m",
+    "date_created": "2026-12-04"
   },
   {
     "date": "2026-12-09",
@@ -912,12 +824,28 @@
     "date_created": "2026-05-20"
   },
   {
+    "date": "2026-12-13",
+    "artist": "Karaoke",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/4ceayknlxbfudi6tunm7sbhydq",
+    "date_created": "2026-12-04"
+  },
+  {
     "date": "2026-12-14",
     "artist": "Honey Revenge X Dead Poet Society",
     "venue": "the complex",
     "city": "slc",
     "url": "https://www.axs.com/events/1536061/honey-revenge-x-dead-poet-society-tickets",
     "date_created": "2026-09-24"
+  },
+  {
+    "date": "2026-12-14",
+    "artist": "Lounge Night",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/xdt4b7s3rffdtdocb4viu72ery",
+    "date_created": "2026-12-04"
   },
   {
     "date": "2026-12-14",
@@ -942,6 +870,14 @@
     "city": "cottonwood",
     "url": "https://thehogwallow.com/music/live/christmas-carols-with-mitokandrea1570.html",
     "date_created": "2026-11-13"
+  },
+  {
+    "date": "2026-12-15",
+    "artist": "DOOM LOUNGE",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/vevyrgea7rbgzb7faxo64k4yhq",
+    "date_created": "2026-12-04"
   },
   {
     "date": "2026-12-15",
@@ -1113,6 +1049,14 @@
   },
   {
     "date": "2026-12-18",
+    "artist": "Justin Cornwall",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/2raapw73sbcitd5nf7gcbeugia",
+    "date_created": "2026-12-04"
+  },
+  {
+    "date": "2026-12-18",
     "artist": "Kurt Bestor",
     "venue": "eccles theater",
     "city": "slc",
@@ -1225,6 +1169,14 @@
   },
   {
     "date": "2026-12-19",
+    "artist": "I Know The DJ",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/vmeyani2wfhrld7vaxzncytpou",
+    "date_created": "2026-12-04"
+  },
+  {
+    "date": "2026-12-19",
     "artist": "Leatherheads 4th Annual Christmas Bash",
     "venue": "leatherheads sports bar",
     "city": "draper",
@@ -1297,6 +1249,14 @@
   },
   {
     "date": "2026-12-20",
+    "artist": "Karaoke",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/i3fyh2rqbzd7xfazbqupzixznm",
+    "date_created": "2026-12-04"
+  },
+  {
+    "date": "2026-12-20",
     "artist": "Oingo Boingo Former Members",
     "venue": "liquid joes",
     "city": "slc",
@@ -1329,6 +1289,14 @@
   },
   {
     "date": "2026-12-21",
+    "artist": "Lounge Night",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/syoswkwywvdpnclktlyrdrlz24",
+    "date_created": "2026-12-04"
+  },
+  {
+    "date": "2026-12-21",
     "artist": "Misdemeanor",
     "venue": "kilby court",
     "city": "slc",
@@ -1350,6 +1318,14 @@
     "city": "slc",
     "url": "https://live-at-the-eccles.com/events/a-magical-cirque-christmas",
     "date_created": "2026-07-14"
+  },
+  {
+    "date": "2026-12-22",
+    "artist": "DOOM LOUNGE",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/3qyr6j6vsjbojh55rc4u5xia4e",
+    "date_created": "2026-12-04"
   },
   {
     "date": "2026-12-22",
@@ -1849,6 +1825,14 @@
   },
   {
     "date": "2027-01-10",
+    "artist": "Patty Griffin Night 1",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1694859/patty-griffin-tickets?skin=stateroom",
+    "date_created": "2026-12-04"
+  },
+  {
+    "date": "2027-01-10",
     "artist": "Robo Pumpkin",
     "venue": "kilby court",
     "city": "slc",
@@ -1870,6 +1854,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/yylxrjeufjcmxdzzq5smjdzhp4",
     "date_created": "2026-10-22"
+  },
+  {
+    "date": "2027-01-11",
+    "artist": "Patty Griffin Night 2",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/artists/104597/patty-griffin-tickets?skin=stateroom",
+    "date_created": "2026-12-04"
   },
   {
     "date": "2027-01-12",
@@ -1992,6 +1984,14 @@
     "date_created": "2026-10-24"
   },
   {
+    "date": "2027-01-15",
+    "artist": "The TRL Party",
+    "venue": "metro music hall - 21+",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/gmtytm72frh4tcbbcucjjs555a",
+    "date_created": "2026-12-04"
+  },
+  {
     "date": "2027-01-16",
     "artist": "Battle Of The Bands 2026",
     "venue": "the urban lounge",
@@ -2022,6 +2022,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/zc6lwe3yx5gw3brchkfuhh3uvq",
     "date_created": "2026-11-21"
+  },
+  {
+    "date": "2027-01-16",
+    "artist": "Obie Trice",
+    "venue": "liquid joes",
+    "city": "slc",
+    "url": "https://liquidjoes.ticketsauce.com/e/obie-trice",
+    "date_created": "2026-12-04"
   },
   {
     "date": "2027-01-16",
@@ -2238,6 +2246,14 @@
     "city": "west valley",
     "url": "https://www.ticketmaster.com/salt-lake-city-stars-vs-valley-west-valley-city-utah-01-23-2027/event/1E006538E69620F9?utm_source=ubs_arenawebsite&utm_medium=organic_web&utm_campaign=ubs_events_calendar",
     "date_created": "2026-10-02"
+  },
+  {
+    "date": "2027-01-23",
+    "artist": "The Emo Night Tour",
+    "venue": "metro music hall - 21+",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/p7wclafww5awne6rxg54ymoigy",
+    "date_created": "2026-12-04"
   },
   {
     "date": "2027-01-23",
@@ -3361,6 +3377,14 @@
   },
   {
     "date": "2027-03-03",
+    "artist": "Lil Man J",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/huqawfscu5celjrfsfsnv26w6u",
+    "date_created": "2026-12-04"
+  },
+  {
+    "date": "2027-03-03",
     "artist": "SZN4 – NEXT STOP: THE TOUR",
     "venue": "soundwell",
     "city": "slc",
@@ -3904,6 +3928,14 @@
     "date_created": "2026-03-22"
   },
   {
+    "date": "2027-03-22",
+    "artist": "Don Omar",
+    "venue": "delta center",
+    "city": "slc",
+    "url": "https://www.deltacenter.com/events/don-omar/",
+    "date_created": "2026-12-04"
+  },
+  {
     "date": "2027-03-23",
     "artist": "Akira Yamaoka",
     "venue": "the depot",
@@ -4358,6 +4390,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/zrs2aebxyrditp44jowd75py5y",
     "date_created": "2026-10-27"
+  },
+  {
+    "date": "2027-04-11",
+    "artist": "Kumo 99",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/2tl26bvfqfgnjckbqjmsffc4ea",
+    "date_created": "2026-12-04"
   },
   {
     "date": "2027-04-11",
@@ -5838,5 +5878,13 @@
     "city": "slc",
     "url": "https://www.ticketmaster.com/event/1E00650D0768A397",
     "date_created": "2026-12-03"
+  },
+  {
+    "date": "2027-12-03",
+    "artist": "A Kurt Bestor Christmas",
+    "venue": "eccles theater",
+    "city": "slc",
+    "url": "https://www.live-at-the-eccles.com/events/kurt-bestor-christmas",
+    "date_created": "2026-12-04"
   }
 ]
