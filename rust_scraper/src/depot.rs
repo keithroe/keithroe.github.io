@@ -31,10 +31,19 @@ pub fn scrape() -> Vec<show::Show> {
     //println!("{}-{}", year, month);
     loop {
         let url = format!("https://www.depotslc.com/shows?start={}", latest_date);
-        //let html = util::get_html(&url).unwrap();
-        let Ok(html) = util::get_html(&url) else {
-            println!("\tWARNING: Failed to open '{}'", url);
-            return shows;
+        let html = match util::get_html_wait(&url, "script[type='application/ld+json']") {
+            Ok(html) => html,
+            Err(e) => {
+                // www.depotslc.com sits behind a Vercel bot challenge, so get_html_wait
+                // falls back to a headless browser for it.
+                if !shows.is_empty() {
+                    // Past the last listed show the page has no event blocks, so the
+                    // wait for them times out. That's the normal end of the listings.
+                    break;
+                }
+                println!("\tWARNING: Failed to open '{}': {:#}", url, e);
+                return shows;
+            }
         };
 
         let mut page_event_count = 0;

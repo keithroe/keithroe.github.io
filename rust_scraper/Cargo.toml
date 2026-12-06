@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+headless_chrome = "1.0"
 anyhow = "1.0.99"
 chrono = { version = "0.4.41", features = ["serde"] }
 regex = "1.11.1"

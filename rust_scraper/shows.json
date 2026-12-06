@@ -1361,6 +1361,14 @@
   },
   {
     "date": "2027-01-02",
+    "artist": "Club 90s Presents 2010s Night (18+)",
+    "venue": "the depot",
+    "city": "slc",
+    "url": "https://www.ticketmaster.com/club-90s-presents-2010s-night-18-salt-lake-city-utah-01-02-2027/event/1E00657EC7616E2F",
+    "date_created": "2026-12-06"
+  },
+  {
+    "date": "2027-01-02",
     "artist": "Eagle Twin",
     "venue": "the urban lounge",
     "city": "slc",
@@ -4025,6 +4033,14 @@
   },
   {
     "date": "2027-04-03",
+    "artist": "The Starting Line",
+    "venue": "the depot",
+    "city": "slc",
+    "url": "https://www.ticketmaster.com/the-starting-line-salt-lake-city-utah-04-03-2027/event/1E006578F07A74DE",
+    "date_created": "2026-12-06"
+  },
+  {
+    "date": "2027-04-03",
     "artist": "Thomas Dollbaum",
     "venue": "the dlc at quarters",
     "city": "slc",
@@ -4464,6 +4480,14 @@
     "date_created": "2026-06-22"
   },
   {
+    "date": "2027-04-25",
+    "artist": "Point North - The Monument World Tour",
+    "venue": "the depot",
+    "city": "slc",
+    "url": "https://www.ticketmaster.com/point-north-the-monument-world-tour-salt-lake-city-utah-04-25-2027/event/1E006582E831AC16",
+    "date_created": "2026-12-06"
+  },
+  {
     "date": "2027-04-26",
     "artist": "Lola Young - Everything Begins",
     "venue": "the union",
@@ -4856,6 +4880,14 @@
     "date_created": "2026-11-05"
   },
   {
+    "date": "2027-05-24",
+    "artist": "Premium Seating: Megadeth",
+    "venue": "utah first",
+    "city": "west valley",
+    "url": "https://www.ticketmaster.com/premium-seating-megadeth-west-valley-city-utah-05-24-2027/event/1E00656A0700A680",
+    "date_created": "2026-12-06"
+  },
+  {
     "date": "2027-05-25",
     "artist": "John Michael Howell: The Poet Tour",
     "venue": "the depot",
@@ -4870,6 +4902,14 @@
     "city": "west valley",
     "url": "https://www.ticketmaster.com/matchbox-twenty-30-west-valley-city-utah-05-26-2027/event/1E006545C57AB629",
     "date_created": "2026-10-14"
+  },
+  {
+    "date": "2027-05-26",
+    "artist": "Premium Seating: Matchbox Twenty",
+    "venue": "utah first",
+    "city": "west valley",
+    "url": "https://www.ticketmaster.com/premium-seating-matchbox-twenty-west-valley-city-utah-05-26-2027/event/1E00655C8DC42A8F",
+    "date_created": "2026-12-06"
   },
   {
     "date": "2027-05-28",
@@ -5024,6 +5064,14 @@
     "date_created": "2026-10-20"
   },
   {
+    "date": "2027-06-22",
+    "artist": "Premium Seating: Papa Roach",
+    "venue": "utah first",
+    "city": "west valley",
+    "url": "https://www.ticketmaster.com/premium-seating-papa-roach-west-valley-city-utah-06-22-2027/event/1E00655C8EC52C32",
+    "date_created": "2026-12-06"
+  },
+  {
     "date": "2027-06-24",
     "artist": "Uncle Strut",
     "venue": "kilby court",
@@ -5062,6 +5110,14 @@
     "city": "slc",
     "url": "https://tixr.com/e/185566",
     "date_created": "2026-07-05"
+  },
+  {
+    "date": "2027-07-08",
+    "artist": "Premium Seating: Stick Figure",
+    "venue": "utah first",
+    "city": "west valley",
+    "url": "https://www.ticketmaster.com/premium-seating-stick-figure-west-valley-city-utah-07-08-2027/event/1E00655C8F902E37",
+    "date_created": "2026-12-06"
   },
   {
     "date": "2027-07-08",
@@ -5262,6 +5318,14 @@
     "city": "west valley",
     "url": "https://www.ticketmaster.com/kings-of-leon-west-valley-city-utah-09-11-2027/event/1E006563EC6968C8",
     "date_created": "2026-11-07"
+  },
+  {
+    "date": "2027-09-11",
+    "artist": "Premium Seating: Kings of Leon",
+    "venue": "utah first",
+    "city": "west valley",
+    "url": "https://www.ticketmaster.com/premium-seating-kings-of-leon-west-valley-city-utah-09-11-2027/event/1E00656A0635A587",
+    "date_created": "2026-12-06"
   },
   {
     "date": "2027-09-12",
