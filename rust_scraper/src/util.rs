@@ -178,7 +178,8 @@ fn fetch_with_browser(url: &str, ready_selector: Option<&str>) -> Result<scraper
     Ok(scraper::Html::parse_document(&result?))
 }
 
-pub fn get_json(url: &str) -> Result<serde_json::Value> {
+/// Plain HTTP JSON fetch: fast, but blocked by sites that reject script clients.
+fn get_json_plain(url: &str) -> Result<serde_json::Value> {
     let body: String = ureq::get(url)
         .header("accept", "application/json,text/plain,*/*;q=0.8")
         .header(
@@ -190,6 +191,28 @@ pub fn get_json(url: &str) -> Result<serde_json::Value> {
         .read_to_string()?;
 
     Ok(serde_json::from_str(&body)?)
+}
+
+/// Fetch JSON. Tries plain HTTP first; if that fails, falls back to headless
+/// Chrome (which renders a JSON response inside a <pre>) and remembers the host.
+pub fn get_json(url: &str) -> Result<serde_json::Value> {
+    let host = url::Url::parse(url)
+        .ok()
+        .and_then(|u| u.host_str().map(str::to_string))
+        .unwrap_or_default();
+
+    if !browser_hosts().lock().unwrap().contains(&host) {
+        match get_json_plain(url) {
+            Ok(json) => return Ok(json),
+            Err(e) => dbg(&format!("plain json fetch of {} failed: {:#}", url, e)),
+        }
+        println!("\t(using headless browser for {})", host);
+        browser_hosts().lock().unwrap().insert(host);
+    }
+
+    let html = fetch_with_browser(url, Some("pre"))?;
+    let pre = select_single(html.root_element(), "pre")?;
+    Ok(serde_json::from_str(&get_text(pre))?)
 }
 
 pub fn month_int_from_str(month_str: &str) -> Result<u32> {

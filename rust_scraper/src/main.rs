@@ -2,6 +2,7 @@ use anyhow::Result;
 use chrono::prelude::*;
 use std::path::Path;
 pub mod aceshigh;
+pub mod americafirst;
 pub mod complex;
 pub mod deltacenter;
 pub mod depot;
@@ -127,6 +128,7 @@ fn main() -> Result<()> {
 
     let mut shows = Vec::new();
     shows.append(&mut aceshigh::scrape());
+    shows.append(&mut americafirst::scrape());
     shows.append(&mut complex::scrape());
     shows.append(&mut deltacenter::scrape());
     shows.append(&mut depot::scrape());

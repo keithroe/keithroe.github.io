@@ -5208,6 +5208,14 @@
     "date_created": "2026-10-28"
   },
   {
+    "date": "2027-08-13",
+    "artist": "Fall Out Boy: Twilight Of The Punks Tour",
+    "venue": "america first field",
+    "city": "sandy",
+    "url": "https://americafirstfield.com/event/fall-out-boy-twilight-of-the-punks-tour/",
+    "date_created": "2026-12-06"
+  },
+  {
     "date": "2027-08-14",
     "artist": "ALT LAKE CITY",
     "venue": "the urban lounge",
@@ -5230,6 +5238,14 @@
     "city": "slc",
     "url": "https://tixr.com/e/181951",
     "date_created": "2026-08-15"
+  },
+  {
+    "date": "2027-08-14",
+    "artist": "Foo Fighters Take Cover Tour 2027",
+    "venue": "america first field",
+    "city": "sandy",
+    "url": "https://americafirstfield.com/event/foo-fighters-take-cover-tour-2027/",
+    "date_created": "2026-12-06"
   },
   {
     "date": "2027-08-15",
