@@ -1,69 +1,5 @@
 [
   {
-    "date": "2026-12-06",
-    "artist": "Fat, Evil Children",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/hnmngxeeufekbbe2esq4xdmjd4",
-    "date_created": "2026-10-16"
-  },
-  {
-    "date": "2026-12-06",
-    "artist": "Holo Holo Music Festival",
-    "venue": "maverik center",
-    "city": "west valley",
-    "url": "https://www.ticketmaster.com/holo-holo-music-festival-west-valley-city-utah-12-06-2025/event/1E0062FD0B746798",
-    "date_created": "2026-02-28"
-  },
-  {
-    "date": "2026-12-06",
-    "artist": "Karaoke",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/qkijnh7fw5agxn2rmb2wi6dg6q",
-    "date_created": "2026-12-03"
-  },
-  {
-    "date": "2026-12-06",
-    "artist": "Michael Smoak – The Purpose Progression: Understanding Your “Why”",
-    "venue": "soundwell",
-    "city": "slc",
-    "url": "https://www.eventliveus.com/event/10425/michaelsmoak",
-    "date_created": "2026-06-09"
-  },
-  {
-    "date": "2026-12-06",
-    "artist": "Spencer Brown",
-    "venue": "soundwell",
-    "city": "slc",
-    "url": "https://tixr.com/e/157122",
-    "date_created": "2025-12-07"
-  },
-  {
-    "date": "2026-12-06",
-    "artist": "Stevie Stone- Goat Talk Tour",
-    "venue": "liquid joes",
-    "city": "slc",
-    "url": "https://tickets.holdmyticket.com/tickets/468167?utm_source=ahdaseerecords&utm_medium=website&utm_cam",
-    "date_created": "2026-10-28"
-  },
-  {
-    "date": "2026-12-06",
-    "artist": "THE DREAD CREW OF ODDWOOD",
-    "venue": "metro music hall - 21+",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/24jfqevov5cazbh45724ay6ewu",
-    "date_created": "2026-07-17"
-  },
-  {
-    "date": "2026-12-06",
-    "artist": "the olllam",
-    "venue": "the state room",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1557942/the-olllam-tickets?skin=stateroom",
-    "date_created": "2026-08-12"
-  },
-  {
     "date": "2026-12-07",
     "artist": "Jonas Brothers",
     "venue": "delta center",
@@ -5782,5 +5718,13 @@
     "city": "slc",
     "url": "https://www.eventliveus.com/event/10508/dennett",
     "date_created": "2026-12-06"
+  },
+  {
+    "date": "2027-12-06",
+    "artist": "Michael Smoak – The Purpose Progression: Understanding Your “Why”",
+    "venue": "soundwell",
+    "city": "slc",
+    "url": "https://www.eventliveus.com/event/10425/michaelsmoak",
+    "date_created": "2026-12-07"
   }
 ]
