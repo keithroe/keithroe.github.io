@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-12-07",
-    "artist": "Jonas Brothers",
-    "venue": "delta center",
-    "city": "slc",
-    "url": "https://www.deltacenter.com/events/jonas-brothers/",
-    "date_created": "2026-08-18"
-  },
-  {
-    "date": "2026-12-07",
-    "artist": "Lounge Night",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/yhme3rnoebe43c5gb7ygvxbvmu",
-    "date_created": "2026-12-04"
-  },
-  {
-    "date": "2026-12-07",
-    "artist": "Mexican Hockey",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/mtnmjp6hgfedzdz5ywzsoogbya",
-    "date_created": "2026-10-15"
-  },
-  {
     "date": "2026-12-08",
     "artist": "DOOM LOUNGE",
     "venue": "international bar",
@@ -977,6 +953,14 @@
   },
   {
     "date": "2026-12-21",
+    "artist": "Saturnalia",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/jou6hluvuvdhrjqfrg74qpfpfy",
+    "date_created": "2026-12-08"
+  },
+  {
+    "date": "2026-12-21",
     "artist": "Worship: The Darkest Night",
     "venue": "church & state",
     "city": "slc",
@@ -1492,7 +1476,7 @@
     "artist": "Melissa Chilinski",
     "venue": "the state room",
     "city": "slc",
-    "url": "/axs.com/events/1707240/melissa-chilinski-tickets/promos/1251957?skin=stateroom&__cf_chl_tk=kHQ3PAU17ZTMlL__WWTKec5478Gec8DdTMjO6dq2s38-1796085161-1.0.1.1-0Xq32CU2rJEne5Kx8T3nMWarramFNWESaKgRR11E200",
+    "url": "https://www.axs.com/events/1707240/melissa-chilinski-tickets?skin=stateroom",
     "date_created": "2026-12-01"
   },
   {
@@ -1548,7 +1532,7 @@
     "artist": "Patty Griffin Night 2",
     "venue": "the state room",
     "city": "slc",
-    "url": "https://www.axs.com/artists/104597/patty-griffin-tickets?skin=stateroom",
+    "url": "https://www.axs.com/events/1732866/patty-griffin-tickets?skin=stateroom",
     "date_created": "2026-12-04"
   },
   {
@@ -2232,6 +2216,14 @@
     "date_created": "2026-11-29"
   },
   {
+    "date": "2027-01-30",
+    "artist": "Yacht Rock Winter Beach Party - Triggers & Yachts",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1735684/yacht-rock-winter-beach-party-tickets/promos/1257427?skin=stateroom",
+    "date_created": "2026-12-08"
+  },
+  {
     "date": "2027-01-31",
     "artist": "Dark Star Orchestra",
     "venue": "the complex",
@@ -2561,6 +2553,14 @@
   },
   {
     "date": "2027-02-10",
+    "artist": "DJ Meredith Marks",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1734290/dj-meredith-marks-tickets",
+    "date_created": "2026-12-08"
+  },
+  {
+    "date": "2027-02-10",
     "artist": "Mouse Powell",
     "venue": "the urban lounge",
     "city": "slc",
@@ -2697,6 +2697,14 @@
   },
   {
     "date": "2027-02-15",
+    "artist": "Robert Earl Keen Night 1",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1734550/robert-earl-keen-tickets?skin=stateroom",
+    "date_created": "2026-12-08"
+  },
+  {
+    "date": "2027-02-15",
     "artist": "Where's West?",
     "venue": "kilby court",
     "city": "slc",
@@ -2710,6 +2718,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/rf43ojfvdjepbn6synku6uqopq",
     "date_created": "2026-10-06"
+  },
+  {
+    "date": "2027-02-16",
+    "artist": "Robert Earl Keen Night 2",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1734551/robert-earl-keen-tickets?skin=stateroom",
+    "date_created": "2026-12-08"
   },
   {
     "date": "2027-02-16",
@@ -2868,7 +2884,7 @@
     "artist": "Mike Gordon",
     "venue": "the commonwealth room",
     "city": "slc",
-    "url": "https://www.axs.com/artists/209744/mike-gordon-tickets?skin=stateroom",
+    "url": "https://www.axs.com/events/1722420/mike-gordon-tickets?skin=stateroom",
     "date_created": "2026-12-02"
   },
   {
@@ -2934,6 +2950,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1642508/layton-giordani-tickets",
     "date_created": "2026-10-07"
+  },
+  {
+    "date": "2027-02-26",
+    "artist": "Lonely Heights",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/3tybwtinsfbszejfjjsfnh43nu",
+    "date_created": "2026-12-08"
   },
   {
     "date": "2027-02-26",
@@ -3294,6 +3318,14 @@
     "city": "west valley",
     "url": "https://www.ticketmaster.com/salt-lake-city-stars-vs-coachella-west-valley-city-utah-03-09-2027/event/1E006538E6AD216F?utm_source=ubs_arenawebsite&utm_medium=organic_web&utm_campaign=ubs_events_calendar",
     "date_created": "2026-10-02"
+  },
+  {
+    "date": "2027-03-09",
+    "artist": "Sleeping With Socks On",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/z5k4ghh6t5ajna62vm23kse4fy",
+    "date_created": "2026-12-08"
   },
   {
     "date": "2027-03-10",
@@ -4041,6 +4073,14 @@
   },
   {
     "date": "2027-04-05",
+    "artist": "Okonski",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1732886/okonski-tickets/promos/1255542?skin=stateroom",
+    "date_created": "2026-12-08"
+  },
+  {
+    "date": "2027-04-05",
     "artist": "Shygirl",
     "venue": "the complex",
     "city": "slc",
@@ -4440,6 +4480,14 @@
     "date_created": "2026-04-27"
   },
   {
+    "date": "2027-04-26",
+    "artist": "The Longest Johns",
+    "venue": "the commonwealth room",
+    "city": "slc",
+    "url": "https://www.axs.com/artists/1114883/the-longest-johns-tickets?skin=stateroom",
+    "date_created": "2026-12-08"
+  },
+  {
     "date": "2027-04-27",
     "artist": "Call Me Karizma",
     "venue": "soundwell",
@@ -4577,6 +4625,14 @@
   },
   {
     "date": "2027-05-06",
+    "artist": "Ogden Twilight 2027 Season Ticket Packages",
+    "venue": "ogden amphitheater",
+    "city": "ogden",
+    "url": "https://www.24tix.com/events/aywhfsn7dbbqfdqbgezraf3d6y",
+    "date_created": "2026-12-08"
+  },
+  {
+    "date": "2027-05-06",
     "artist": "Palaye Royale",
     "venue": "the depot",
     "city": "slc",
@@ -4590,6 +4646,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1680079/panchiko-tickets",
     "date_created": "2026-11-03"
+  },
+  {
+    "date": "2027-05-06",
+    "artist": "Tove Lo - ESTRUS TOUR",
+    "venue": "ogden amphitheater",
+    "city": "ogden",
+    "url": "https://www.24tix.com/events/uj5hdaqbffhtbhctlly5g3tjvm",
+    "date_created": "2026-12-08"
   },
   {
     "date": "2027-05-07",
@@ -4696,6 +4760,14 @@
     "date_created": "2026-05-17"
   },
   {
+    "date": "2027-05-15",
+    "artist": "underscores",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1734315/underscores-tickets",
+    "date_created": "2026-12-08"
+  },
+  {
     "date": "2027-05-16",
     "artist": "DIIV",
     "venue": "metro music hall - 21+",
@@ -4748,7 +4820,7 @@
     "artist": "Jon Pardi: Gamblin’ Man Tour",
     "venue": "maverik center",
     "city": "west valley",
-    "url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2026-west-valley-city-utah-05-20-2027/event/1E0064F081725388?utm_source=ubs_arenawebsite&utm_medium=organic_web&utm_campaign=ubs_events_calendar",
+    "url": "https://www.ticketmaster.com/jon-pardi-gamblin-man-tour-2027-west-valley-city-utah-05-20-2027/event/1E0064F081725388?utm_source=ubs_arenawebsite&utm_medium=organic_web&utm_campaign=ubs_events_calendar",
     "date_created": "2026-10-16"
   },
   {
@@ -4953,6 +5025,14 @@
   },
   {
     "date": "2027-06-13",
+    "artist": "Creed - the ONE tour",
+    "venue": "utah first",
+    "city": "west valley",
+    "url": "https://www.ticketmaster.com/creed-the-one-tour-west-valley-city-utah-06-13-2027/event/1E0065830BB2F895",
+    "date_created": "2026-12-08"
+  },
+  {
+    "date": "2027-06-13",
     "artist": "Haute & Freddy’s Big Disgrace Tour",
     "venue": "soundwell",
     "city": "slc",
@@ -4982,6 +5062,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/z57rgpqxqvbu7oia3fnt5p4bva",
     "date_created": "2026-10-07"
+  },
+  {
+    "date": "2027-06-20",
+    "artist": "Third Eye Blind & 311",
+    "venue": "utah first",
+    "city": "west valley",
+    "url": "https://www.ticketmaster.com/third-eye-blind-311-west-valley-city-utah-06-20-2027/event/1E006583CE569A04",
+    "date_created": "2026-12-08"
   },
   {
     "date": "2027-06-21",
@@ -5078,6 +5166,14 @@
     "city": "slc",
     "url": "https://www.live-at-the-eccles.com/events/franco-escamilla",
     "date_created": "2026-09-18"
+  },
+  {
+    "date": "2027-07-17",
+    "artist": "Thunder from Down Under",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1722298/thunder-from-down-under-tickets",
+    "date_created": "2026-12-08"
   },
   {
     "date": "2027-07-18",
