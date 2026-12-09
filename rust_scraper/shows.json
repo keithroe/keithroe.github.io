@@ -1,53 +1,5 @@
 [
   {
-    "date": "2026-12-08",
-    "artist": "DOOM LOUNGE",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/zlwf6hvbizbmhi5n7h7dbnqbau",
-    "date_created": "2026-12-03"
-  },
-  {
-    "date": "2026-12-08",
-    "artist": "Night Lovell",
-    "venue": "the complex",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1622826/night-lovell-tickets",
-    "date_created": "2026-09-29"
-  },
-  {
-    "date": "2026-12-08",
-    "artist": "Pokey LaFarge",
-    "venue": "the commonwealth room",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1438077/pokey-lafarge-tickets?skin=stateroom",
-    "date_created": "2026-05-13"
-  },
-  {
-    "date": "2026-12-08",
-    "artist": "Salt Lake City Stars vs. Santa Cruz Warriors",
-    "venue": "maverik center",
-    "city": "west valley",
-    "url": "https://www.ticketmaster.com/salt-lake-city-stars-vs-santa-west-valley-city-utah-12-08-2026/event/1E006538E68E20D1?utm_source=ubs_arenawebsite&utm_medium=organic_web&utm_campaign=ubs_events_calendar",
-    "date_created": "2026-10-02"
-  },
-  {
-    "date": "2026-12-08",
-    "artist": "The Wooten Brothers",
-    "venue": "the state room",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1496264/the-wooten-brothers-tickets?skin=stateroom",
-    "date_created": "2026-06-26"
-  },
-  {
-    "date": "2026-12-08",
-    "artist": "Victor Wooten and The Wooten Brothers",
-    "venue": "the state room",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1496264/the-wooten-brothers-tickets?skin=stateroom",
-    "date_created": "2026-10-01"
-  },
-  {
     "date": "2026-12-09",
     "artist": "Ancient Entities, Debrider, & Simian",
     "venue": "aces high",
@@ -342,6 +294,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/jz4wu6rxjzdrlme4eqjifnad64",
     "date_created": "2026-12-02"
+  },
+  {
+    "date": "2026-12-12",
+    "artist": "Appleseed",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/fyj77vrsorb5bchqcl7rbmhx2u",
+    "date_created": "2026-12-09"
   },
   {
     "date": "2026-12-12",
@@ -1289,6 +1249,14 @@
   },
   {
     "date": "2027-01-02",
+    "artist": "Couch Tour: A Phish Live Stream",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1736177/couch-tour-a-phish-live-stream-tickets?skin=stateroom",
+    "date_created": "2026-12-09"
+  },
+  {
+    "date": "2027-01-02",
     "artist": "Eagle Twin",
     "venue": "the urban lounge",
     "city": "slc",
@@ -2217,6 +2185,14 @@
   },
   {
     "date": "2027-01-30",
+    "artist": "Yacht Rock Winter Beach Party - Triggers & Slips",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1735684/yacht-rock-winter-beach-party-tickets/promos/1257427?skin=stateroom",
+    "date_created": "2026-12-09"
+  },
+  {
+    "date": "2027-01-30",
     "artist": "Yacht Rock Winter Beach Party - Triggers & Yachts",
     "venue": "the state room",
     "city": "slc",
@@ -2254,6 +2230,14 @@
     "city": "slc",
     "url": "https://www.eventliveus.com/event/10263/surf-mesa",
     "date_created": "2026-02-01"
+  },
+  {
+    "date": "2027-02-01",
+    "artist": "2027 Live Nation Lawn Pass - Utah First Credit Union Amphitheatre",
+    "venue": "utah first",
+    "city": "west valley",
+    "url": "https://www.ticketmaster.com/2027-live-nation-lawn-pass-utah-west-valley-city-utah-02-01-2027/event/1E006582BD117E11",
+    "date_created": "2026-12-09"
   },
   {
     "date": "2027-02-01",
@@ -2569,6 +2553,14 @@
   },
   {
     "date": "2027-02-10",
+    "artist": "Nero's Day At Disneyland",
+    "venue": "metro music hall - all ages",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/mt5auxgzszb6blugzwhsuivdpq",
+    "date_created": "2026-12-09"
+  },
+  {
+    "date": "2027-02-10",
     "artist": "Riley!",
     "venue": "kilby court",
     "city": "slc",
@@ -2630,6 +2622,14 @@
     "city": "slc",
     "url": "https://www.live-at-the-eccles.com/events/la-la-land-in-concert",
     "date_created": "2026-06-10"
+  },
+  {
+    "date": "2027-02-13",
+    "artist": "La Roux",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/rtgnzmqvonggtkqyhtsxt7bmvm",
+    "date_created": "2026-12-09"
   },
   {
     "date": "2027-02-13",
@@ -3038,6 +3038,14 @@
     "city": "slc",
     "url": "https://www.eventliveus.com/event/10272/denm",
     "date_created": "2026-03-01"
+  },
+  {
+    "date": "2027-02-28",
+    "artist": "The Free Label",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/rrxacv4oo5fbzl5ncajuzrnxh4",
+    "date_created": "2026-12-09"
   },
   {
     "date": "2027-03-01",
@@ -3752,6 +3760,14 @@
     "date_created": "2026-11-19"
   },
   {
+    "date": "2027-03-24",
+    "artist": "Starset",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1734575/starset-tickets",
+    "date_created": "2026-12-09"
+  },
+  {
     "date": "2027-03-25",
     "artist": "ASIRIS",
     "venue": "metro music hall - all ages",
@@ -3806,6 +3822,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1700866/hol-tickets",
     "date_created": "2026-11-21"
+  },
+  {
+    "date": "2027-03-26",
+    "artist": "Moon Walker & That Handsome Devil",
+    "venue": "the pearl on main",
+    "city": "midvale",
+    "url": "https://www.24tix.com/events/hmybqdzyqzez3imekmh23uffwq",
+    "date_created": "2026-12-09"
   },
   {
     "date": "2027-03-26",
@@ -3952,6 +3976,30 @@
     "date_created": "2026-10-21"
   },
   {
+    "date": "2027-04-01",
+    "artist": "Nicole Atkins",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/qg26zpkeonfvdgdresgnb63vzy",
+    "date_created": "2026-12-09"
+  },
+  {
+    "date": "2027-04-01",
+    "artist": "Robert Lester Folsom",
+    "venue": "metro music hall - all ages",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/d5evtc3r7fcd5f4rdnxkprocma",
+    "date_created": "2026-12-09"
+  },
+  {
+    "date": "2027-04-02",
+    "artist": "Enter Shikari",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1734901/enter-shikari-tickets",
+    "date_created": "2026-12-09"
+  },
+  {
     "date": "2027-04-02",
     "artist": "FEID",
     "venue": "delta center",
@@ -3982,6 +4030,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/p3eaq3yoofgppl6cclkqyynzse",
     "date_created": "2026-11-10"
+  },
+  {
+    "date": "2027-04-03",
+    "artist": "GORILLA BISCUITS / TERROR",
+    "venue": "metro music hall - all ages",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/acnyvtu5ofdgfam3fyktzdrrvy",
+    "date_created": "2026-12-09"
   },
   {
     "date": "2027-04-03",
@@ -4073,6 +4129,14 @@
   },
   {
     "date": "2027-04-05",
+    "artist": "Mercury / Violet Grohl",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/lyucm5osnbhnfm3bafqizrlxo4",
+    "date_created": "2026-12-09"
+  },
+  {
+    "date": "2027-04-05",
     "artist": "Okonski",
     "venue": "the state room",
     "city": "slc",
@@ -4118,6 +4182,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/zrtnwnop7zgtbbhswwrathypeu",
     "date_created": "2026-11-12"
+  },
+  {
+    "date": "2027-04-08",
+    "artist": "Flyleaf with Lacey Sturm - 20th Anniv. Tour - The Final U.S. Chapter",
+    "venue": "the depot",
+    "city": "slc",
+    "url": "https://www.ticketmaster.com/flyleaf-with-lacey-sturm-20th-anniv-salt-lake-city-utah-04-08-2027/event/1E006582D25B93A0",
+    "date_created": "2026-12-09"
   },
   {
     "date": "2027-04-08",
@@ -4350,6 +4422,22 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/eidthn473jgdxduvwk7dsxg7j4",
     "date_created": "2026-11-18"
+  },
+  {
+    "date": "2027-04-20",
+    "artist": "The HU & Apocalyptica",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1735353/the-hu-apocalyptica-tickets",
+    "date_created": "2026-12-09"
+  },
+  {
+    "date": "2027-04-21",
+    "artist": "Macseal",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/luj3lx7ks5elleg2q3ftvpupfi",
+    "date_created": "2026-12-09"
   },
   {
     "date": "2027-04-22",
@@ -4832,6 +4920,14 @@
     "date_created": "2026-10-08"
   },
   {
+    "date": "2027-05-20",
+    "artist": "Trey Lewis",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1736757/trey-lewis-tickets?skin=stateroom",
+    "date_created": "2026-12-09"
+  },
+  {
     "date": "2027-05-21",
     "artist": "Babes in Canyon",
     "venue": "the state room",
@@ -4950,6 +5046,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/yxuyojh46zfdro3ipjklbtvhay",
     "date_created": "2026-12-03"
+  },
+  {
+    "date": "2027-06-03",
+    "artist": "Hippie Sabotage",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1734596/hippie-sabotage-tickets",
+    "date_created": "2026-12-09"
   },
   {
     "date": "2027-06-03",
