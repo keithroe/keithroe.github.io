@@ -1,93 +1,5 @@
 [
   {
-    "date": "2026-12-10",
-    "artist": "3BallMTY",
-    "venue": "the complex",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1603067/3ballmty-tickets",
-    "date_created": "2026-09-11"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "A Very Holiday Christmas - Starring Sequoia, and Lady Façade",
-    "venue": "the urban lounge",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/f3qife2rq5gpdfqk52ee5bghom",
-    "date_created": "2026-11-20"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "Bad Air Radio",
-    "venue": "hog wallow",
-    "city": "cottonwood",
-    "url": "https://thehogwallow.com/music/live/bad-air-radio1567.html",
-    "date_created": "2026-11-13"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "Gavn!",
-    "venue": "soundwell",
-    "city": "slc",
-    "url": "https://tixr.com/e/152137",
-    "date_created": "2025-12-11"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "Josie Edwards",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/3lqfy7fmjzhn5d73oh5s5btm4m",
-    "date_created": "2026-09-11"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "RadioWest 25th Anniversary",
-    "venue": "the state room",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1661456/kuer-25th-anniversary-tickets?skin=stateroom",
-    "date_created": "2026-10-17"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "Rambunctious",
-    "venue": "hog wallow",
-    "city": "cottonwood",
-    "url": "https://thehogwallow.com/music/live/rambunctious1580.html",
-    "date_created": "2026-11-16"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "Robber Robber",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/svg5jvqfifcwbervikhr5dp3me",
-    "date_created": "2026-10-10"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "Talk Show! The Musical",
-    "venue": "the urban lounge",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/opfkbbp3zjfhripjvuj5gitdwa",
-    "date_created": "2026-11-13"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "The Caraways",
-    "venue": "the dlc at quarters",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/62jgbkdqsjattghmjbncf333be",
-    "date_created": "2026-12-02"
-  },
-  {
-    "date": "2026-12-10",
-    "artist": "The Kilans",
-    "venue": "metro music hall - all ages",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/7xud3vpoinbm5mnvahy5dhxuaq",
-    "date_created": "2026-08-19"
-  },
-  {
     "date": "2026-12-11",
     "artist": "Alison's Halo",
     "venue": "kilby court",
@@ -2016,6 +1928,14 @@
     "date_created": "2026-11-29"
   },
   {
+    "date": "2027-01-28",
+    "artist": "Wave Of Discord",
+    "venue": "the dlc at quarters",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/cwm4z3fnond77ks3cbm54qh5h4",
+    "date_created": "2026-12-11"
+  },
+  {
     "date": "2027-01-29",
     "artist": "Boogie T",
     "venue": "the complex",
@@ -2582,6 +2502,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/4dgttf5sdrdohdbzh2p76cxvbe",
     "date_created": "2026-11-12"
+  },
+  {
+    "date": "2027-02-12",
+    "artist": "Dash Berlin",
+    "venue": "soundwell",
+    "city": "slc",
+    "url": "https://www.eventliveus.com/event/10651/dashberlin",
+    "date_created": "2026-12-11"
   },
   {
     "date": "2027-02-12",
@@ -3934,6 +3862,14 @@
     "city": "slc",
     "url": "https://www.deltacenter.com/events/hans-zimmer/",
     "date_created": "2026-10-12"
+  },
+  {
+    "date": "2027-03-27",
+    "artist": "JustB KPOP Rave 2027",
+    "venue": "the depot",
+    "city": "slc",
+    "url": "https://www.ticketmaster.com/justb-kpop-rave-2027-salt-lake-city-utah-03-27-2027/event/1E006588B27155BE",
+    "date_created": "2026-12-11"
   },
   {
     "date": "2027-03-28",
