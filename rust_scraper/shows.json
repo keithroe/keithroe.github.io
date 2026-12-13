@@ -1,141 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "artist": "12 Bands of Christmas",
-    "venue": "the urban lounge",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/7yhovd42ere7rn5zqkwbjgqjeq",
-    "date_created": "2026-11-07"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "AUXO",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/jz4wu6rxjzdrlme4eqjifnad64",
-    "date_created": "2026-12-02"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Appleseed",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/fyj77vrsorb5bchqcl7rbmhx2u",
-    "date_created": "2026-12-09"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "BINGO LOCO",
-    "venue": "the union",
-    "city": "slc",
-    "url": "https://theunioneventcenter.com/upcomingevents/decemberbingo",
-    "date_created": "2026-09-18"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Born Of Osiris x Miss May I",
-    "venue": "metro music hall - 21+",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/i77mjwcr7nbe7k2nxzr2qhas4i",
-    "date_created": "2026-08-12"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Desi Banks",
-    "venue": "the complex",
-    "city": "slc",
-    "url": "https://www.thecomplexslc.com/event-2935.htm",
-    "date_created": "2026-05-02"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Desi Banks: YOUR FAVORITE COUSIN",
-    "venue": "the complex",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1427046/desi-banks-your-favorite-cousin-tickets",
-    "date_created": "2026-09-05"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Markus Schulz",
-    "venue": "soundwell",
-    "city": "slc",
-    "url": "https://tixr.com/e/151686",
-    "date_created": "2025-12-13"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Midnight T",
-    "venue": "soundwell",
-    "city": "slc",
-    "url": "https://www.eventliveus.com/event/10600/midnightt",
-    "date_created": "2026-11-10"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Mobius.Wave",
-    "venue": "hog wallow",
-    "city": "cottonwood",
-    "url": "https://thehogwallow.com/music/live/mobius.wave1569.html",
-    "date_created": "2026-11-13"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "NSPS Holiday Extravaganza",
-    "venue": "the dlc at quarters",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/3wjyt3d7pbgrrmgogsexedfmfy",
-    "date_created": "2026-11-19"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Prikfest 3 X-Mas Massacre",
-    "venue": "aces high",
-    "city": "slc",
-    "url": "https://aceshighsaloon.com/event/prikfest-3-x-mas-massacre/",
-    "date_created": "2026-09-21"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Sangre Hirviendo 8º Aniversario",
-    "venue": "liquid joes",
-    "city": "slc",
-    "url": "https://liquidjoes.ticketsauce.com/e/sangre-hirviendo-8%C2%BA-aniversario",
-    "date_created": "2026-09-09"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "SoDown",
-    "venue": "the complex",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1551449/sodown-tickets",
-    "date_created": "2026-09-05"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "Sunday Cruise x Appleseed",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/fyj77vrsorb5bchqcl7rbmhx2u",
-    "date_created": "2026-09-11"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "The Eighth Annual Craft Lake City Holiday Market",
-    "venue": "mountain america expo center",
-    "city": "sandy",
-    "url": "https://www.24tix.com/events/l72r7uhi35hy7gtpwup6ksyhpq",
-    "date_created": "2026-09-24"
-  },
-  {
-    "date": "2026-12-12",
-    "artist": "The SPAZMATICS",
-    "venue": "leatherheads sports bar",
-    "city": "draper",
-    "url": "https://www.24tix.com/events/qumyxuaq3nfdlcangqv6vey7xi",
-    "date_created": "2026-11-22"
-  },
-  {
     "date": "2026-12-13",
     "artist": "Beartooth: Pure Ecstasy World Tour",
     "venue": "the union",
@@ -1041,6 +905,14 @@
   },
   {
     "date": "2027-01-06",
+    "artist": "MYLO BYBEE",
+    "venue": "the dlc at quarters",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/gzjy7awlkvfhjc7mys63pkmreu",
+    "date_created": "2026-12-13"
+  },
+  {
+    "date": "2027-01-06",
     "artist": "MoonTour",
     "venue": "kilby court",
     "city": "slc",
@@ -1158,6 +1030,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1705156/the-discographers-tickets?skin=stateroom",
     "date_created": "2026-12-01"
+  },
+  {
+    "date": "2027-01-08",
+    "artist": "The Moonspinners",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/l6nodmlq4jh6vgzsp7zzuayy34",
+    "date_created": "2026-12-13"
   },
   {
     "date": "2027-01-09",
@@ -5185,6 +5065,14 @@
   },
   {
     "date": "2027-06-13",
+    "artist": "Premium Seating: Creed",
+    "venue": "utah first",
+    "city": "west valley",
+    "url": "https://www.ticketmaster.com/premium-seating-creed-west-valley-city-utah-06-13-2027/event/1E0065840127E97A",
+    "date_created": "2026-12-13"
+  },
+  {
+    "date": "2027-06-13",
     "artist": "Rock Camp SLC Summer Showcase Session 1",
     "venue": "soundwell",
     "city": "slc",
@@ -5982,5 +5870,21 @@
     "city": "slc",
     "url": "https://www.eventliveus.com/event/10536/ripe",
     "date_created": "2026-12-12"
+  },
+  {
+    "date": "2027-12-12",
+    "artist": "Midnight T",
+    "venue": "soundwell",
+    "city": "slc",
+    "url": "https://www.eventliveus.com/event/10600/midnightt",
+    "date_created": "2026-12-13"
+  },
+  {
+    "date": "2027-12-12",
+    "artist": "The Eighth Annual Craft Lake City Holiday Market",
+    "venue": "mountain america expo center",
+    "city": "sandy",
+    "url": "https://www.24tix.com/events/l72r7uhi35hy7gtpwup6ksyhpq",
+    "date_created": "2026-12-13"
   }
 ]
