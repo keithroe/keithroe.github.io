@@ -1,61 +1,5 @@
 [
   {
-    "date": "2026-12-16",
-    "artist": "Buffalo Traffic Jam",
-    "venue": "the complex",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1438472/buffalo-traffic-jam-tickets",
-    "date_created": "2026-09-05"
-  },
-  {
-    "date": "2026-12-16",
-    "artist": "Buffalo Traffic Jam - Pictures of You Tour",
-    "venue": "the complex",
-    "city": "slc",
-    "url": "https://www.thecomplexslc.com/event-2949.htm",
-    "date_created": "2026-05-13"
-  },
-  {
-    "date": "2026-12-16",
-    "artist": "COAT DRIVE CONCERT",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/bcgjgdi3jvf33pd2h653e2i3pa",
-    "date_created": "2026-12-02"
-  },
-  {
-    "date": "2026-12-16",
-    "artist": "Cal Cook",
-    "venue": "the urban lounge",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/lguedvv3vvegxol6p4mpuhyou4",
-    "date_created": "2026-09-23"
-  },
-  {
-    "date": "2026-12-16",
-    "artist": "Milk & Bone",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/5xkachbkt5ca7o3ks5xzetkusq",
-    "date_created": "2026-09-03"
-  },
-  {
-    "date": "2026-12-16",
-    "artist": "Save Ferris",
-    "venue": "metro music hall - 21+",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/wp3bmc7j2nd4jbaw4wze6yzgjy",
-    "date_created": "2026-09-23"
-  },
-  {
-    "date": "2026-12-16",
-    "artist": "TJ Gurn",
-    "venue": "hog wallow",
-    "city": "cottonwood",
-    "url": "https://thehogwallow.com/music/live/tj-gurn1572.html",
-    "date_created": "2026-11-13"
-  },
-  {
     "date": "2026-12-17",
     "artist": "A Benefit Show for the Rape Recovery Center",
     "venue": "the dlc at quarters",
@@ -953,6 +897,14 @@
   },
   {
     "date": "2027-01-08",
+    "artist": "Billies Boobless Bash – Top Surgery Fundraiser Drag Show",
+    "venue": "aces high",
+    "city": "slc",
+    "url": "https://aceshighsaloon.com/event/billies-boobless-bash-top-surgery-fundraiser-drag-show/",
+    "date_created": "2026-12-17"
+  },
+  {
+    "date": "2027-01-08",
     "artist": "Broadway Rave",
     "venue": "metro music hall - 21+",
     "city": "slc",
@@ -1166,6 +1118,14 @@
     "city": "slc",
     "url": "https://www.live-at-the-eccles.com/events/the-legend-of-korra-in-concert",
     "date_created": "2026-08-05"
+  },
+  {
+    "date": "2027-01-13",
+    "artist": "Chegoya: The Greatest Night Of Your Life",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/st22fcoymfhdzfraxh7vomxgr4",
+    "date_created": "2026-12-17"
   },
   {
     "date": "2027-01-13",
@@ -1494,6 +1454,14 @@
     "city": "slc",
     "url": "https://liquidjoes.ticketsauce.com/e/bucket-list-bash-for-jessica-harrop",
     "date_created": "2026-12-15"
+  },
+  {
+    "date": "2027-01-22",
+    "artist": "Cosmic Country Music Night",
+    "venue": "the dlc at quarters",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/erfkvwl6gbbwnicnk7c5vswq6y",
+    "date_created": "2026-12-17"
   },
   {
     "date": "2027-01-22",
@@ -2249,6 +2217,14 @@
   },
   {
     "date": "2027-02-07",
+    "artist": "CAMO Live @ Kilby Court",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/fnxg2pvxnzgmrnbbdj7ruh3j3e",
+    "date_created": "2026-12-17"
+  },
+  {
+    "date": "2027-02-07",
     "artist": "Romeo + Juliet in Concert",
     "venue": "eccles theater",
     "city": "slc",
@@ -2593,6 +2569,14 @@
   },
   {
     "date": "2027-02-19",
+    "artist": "Holy Priest",
+    "venue": "the complex",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1743778/holy-priest-tickets",
+    "date_created": "2026-12-17"
+  },
+  {
+    "date": "2027-02-19",
     "artist": "Polyphia: BE NOT AFRAID World Tour",
     "venue": "the depot",
     "city": "slc",
@@ -2641,6 +2625,14 @@
   },
   {
     "date": "2027-02-20",
+    "artist": "The Pranksters",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1751732/the-pranksters-tickets/promos/1265489?skin=stateroom",
+    "date_created": "2026-12-17"
+  },
+  {
+    "date": "2027-02-20",
     "artist": "Wyatt Lowe",
     "venue": "kilby court",
     "city": "slc",
@@ -2670,6 +2662,22 @@
     "city": "slc",
     "url": "https://tixr.com/e/171782",
     "date_created": "2026-02-22"
+  },
+  {
+    "date": "2027-02-22",
+    "artist": "Kami Kehoe",
+    "venue": "kilby court",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/wsppfqmvevfkbcap3w4prt5yqa",
+    "date_created": "2026-12-17"
+  },
+  {
+    "date": "2027-02-22",
+    "artist": "Sawyer Hill",
+    "venue": "metro music hall - all ages",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/afnra7x6jvhixkqii22c6kyp7u",
+    "date_created": "2026-12-17"
   },
   {
     "date": "2027-02-23",
@@ -2846,6 +2854,14 @@
     "city": "slc",
     "url": "https://www.eventliveus.com/event/10272/denm",
     "date_created": "2026-03-01"
+  },
+  {
+    "date": "2027-02-28",
+    "artist": "Honey Island Swamp Band",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1751443/honey-island-swamp-band-tickets?skin=stateroom",
+    "date_created": "2026-12-17"
   },
   {
     "date": "2027-02-28",
@@ -3641,6 +3657,14 @@
   },
   {
     "date": "2027-03-21",
+    "artist": "SOIL",
+    "venue": "leatherheads sports bar",
+    "city": "draper",
+    "url": "https://www.24tix.com/events/mqyb4p2cmjax3ppcunrzr5kghm",
+    "date_created": "2026-12-17"
+  },
+  {
+    "date": "2027-03-21",
     "artist": "SOLD OUT: Sultan + Shepard",
     "venue": "soundwell",
     "city": "slc",
@@ -4081,6 +4105,14 @@
   },
   {
     "date": "2027-04-04",
+    "artist": "Lily Seabird w/ James Eichman",
+    "venue": "SEE EVENT LISTING",
+    "city": "slc",
+    "url": "https://www.hyphaproductions.com/events/lily-seabird-w-james-eichman",
+    "date_created": "2026-12-17"
+  },
+  {
+    "date": "2027-04-04",
     "artist": "Wild Pink",
     "venue": "kilby court",
     "city": "slc",
@@ -4320,6 +4352,14 @@
     "date_created": "2026-11-18"
   },
   {
+    "date": "2027-04-16",
+    "artist": "Tragic Black: Rozz Williams Memorial",
+    "venue": "metro music hall - 21+",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/vcssheynabfjtmvokkh6brglpe",
+    "date_created": "2026-12-17"
+  },
+  {
     "date": "2027-04-17",
     "artist": "Drakulas",
     "venue": "the state room",
@@ -4454,6 +4494,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1736951/warlord-colossus-tickets",
     "date_created": "2026-12-10"
+  },
+  {
+    "date": "2027-04-22",
+    "artist": "David J",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/2bqo6c6xlbhszdpqq2yfw2hcm4",
+    "date_created": "2026-12-17"
   },
   {
     "date": "2027-04-22",
