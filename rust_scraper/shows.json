@@ -1,69 +1,5 @@
 [
   {
-    "date": "2026-12-17",
-    "artist": "A Benefit Show for the Rape Recovery Center",
-    "venue": "the dlc at quarters",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/eqxqc6jp6nc7noldzcxibm54zm",
-    "date_created": "2026-11-04"
-  },
-  {
-    "date": "2026-12-17",
-    "artist": "Balduvian Bears",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/qifznz7p6nf4pcewghrfbln2k4",
-    "date_created": "2026-09-03"
-  },
-  {
-    "date": "2026-12-17",
-    "artist": "Comedy Localized",
-    "venue": "the urban lounge",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/jlboqsvekbd6vocxoa2u4iqlp4",
-    "date_created": "2026-12-01"
-  },
-  {
-    "date": "2026-12-17",
-    "artist": "Reggae Thursday",
-    "venue": "hog wallow",
-    "city": "cottonwood",
-    "url": "https://thehogwallow.com/music/live/rgt2612.html",
-    "date_created": "2026-11-13"
-  },
-  {
-    "date": "2026-12-17",
-    "artist": "TAPE NITE",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/alg63a2pafcv7jdusg7jqrmykm",
-    "date_created": "2026-12-02"
-  },
-  {
-    "date": "2026-12-17",
-    "artist": "The Galaxxy Band - A Very Galaxxy Holiday",
-    "venue": "metro music hall - 21+",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/racngrlihfbvllnfuma6h3byv4",
-    "date_created": "2026-11-04"
-  },
-  {
-    "date": "2026-12-17",
-    "artist": "The Galaxxy Band - Christmas Cabaret",
-    "venue": "metro music hall - 21+",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/racngrlihfbvllnfuma6h3byv4",
-    "date_created": "2026-11-17"
-  },
-  {
-    "date": "2026-12-17",
-    "artist": "The Last Wild Buffalo",
-    "venue": "the state room",
-    "city": "slc",
-    "url": "https://www.axs.com/events/1613712/the-last-wild-buffalo-tickets?skin=stateroom",
-    "date_created": "2026-09-18"
-  },
-  {
     "date": "2026-12-18",
     "artist": "Girlfriends",
     "venue": "kilby court",
@@ -758,6 +694,14 @@
     "city": "slc",
     "url": "https://www.ticketmaster.com/club-90s-presents-2010s-night-18-salt-lake-city-utah-01-02-2027/event/1E00657EC7616E2F",
     "date_created": "2026-12-06"
+  },
+  {
+    "date": "2027-01-02",
+    "artist": "Club 90s Presents The Body Ball (18+)",
+    "venue": "the depot",
+    "city": "slc",
+    "url": "https://www.ticketmaster.com/club-90s-presents-the-body-ball-salt-lake-city-utah-01-02-2027/event/1E006590AA9249E9",
+    "date_created": "2026-12-18"
   },
   {
     "date": "2027-01-02",
@@ -2552,6 +2496,14 @@
     "date_created": "2026-11-03"
   },
   {
+    "date": "2027-02-18",
+    "artist": "Tyler Dial",
+    "venue": "the state room",
+    "city": "slc",
+    "url": "https://www.axs.com/events/1751717/tyler-dial-tickets?skin=stateroom",
+    "date_created": "2026-12-18"
+  },
+  {
     "date": "2027-02-19",
     "artist": "Aubory Bugg",
     "venue": "kilby court",
@@ -2974,6 +2926,14 @@
     "city": "west valley",
     "url": "https://www.ticketmaster.com/salt-lake-city-stars-vs-mexico-west-valley-city-utah-03-03-2027/event/1E006538E6AA2151?utm_source=ubs_arenawebsite&utm_medium=organic_web&utm_campaign=ubs_events_calendar",
     "date_created": "2026-10-02"
+  },
+  {
+    "date": "2027-03-04",
+    "artist": "Brick By Brick",
+    "venue": "black lung society",
+    "city": "ogden",
+    "url": "https://www.24tix.com/events/kbavjdgdfbfmhdpg7nphf4mcuq",
+    "date_created": "2026-12-18"
   },
   {
     "date": "2027-03-04",
@@ -3590,6 +3550,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/7xgcnaugdngftmsziocd7672mi",
     "date_created": "2026-12-05"
+  },
+  {
+    "date": "2027-03-20",
+    "artist": "Anti Prom",
+    "venue": "metro music hall - all ages",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/vzdsz7zmu5celk7gmv5c2g4dsq",
+    "date_created": "2026-12-18"
   },
   {
     "date": "2027-03-20",
@@ -4920,6 +4888,14 @@
     "date_created": "2026-11-17"
   },
   {
+    "date": "2027-05-09",
+    "artist": "Unto Others",
+    "venue": "the urban lounge",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/wpmqx7jxnba7nnrrhxjx3suwni",
+    "date_created": "2026-12-18"
+  },
+  {
     "date": "2027-05-11",
     "artist": "KEO",
     "venue": "kilby court",
@@ -5308,7 +5284,7 @@
     "artist": "Utah Blues Festival 2027",
     "venue": "other rooms",
     "city": "slc?",
-    "url": "https://www.utahbluesfest.org/#buy-tickets",
+    "url": "https://www.axs.com/events/1738362/2027-utah-blues-festival-friday-tickets?skin=stateroom",
     "date_created": "2026-11-03"
   },
   {
