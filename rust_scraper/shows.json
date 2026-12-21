@@ -1,53 +1,5 @@
 [
   {
-    "date": "2026-12-20",
-    "artist": "Friendsmas (360º)",
-    "venue": "soundwell",
-    "city": "slc",
-    "url": "https://tixr.com/e/168865",
-    "date_created": "2025-12-21"
-  },
-  {
-    "date": "2026-12-20",
-    "artist": "Karaoke",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/i3fyh2rqbzd7xfazbqupzixznm",
-    "date_created": "2026-12-04"
-  },
-  {
-    "date": "2026-12-20",
-    "artist": "Oingo Boingo Former Members",
-    "venue": "liquid joes",
-    "city": "slc",
-    "url": "https://liquidjoes.ticketsauce.com/e/oingo-boingo-former-members-dec20",
-    "date_created": "2026-09-25"
-  },
-  {
-    "date": "2026-12-20",
-    "artist": "SLC Metal Flea Market – Chasmlurk, Room, Oscilliascura, & Contraferous",
-    "venue": "aces high",
-    "city": "slc",
-    "url": "https://aceshighsaloon.com/event/slc-metal-flea-market-chasmlurk-room-oscilliascura-contraferous/",
-    "date_created": "2026-12-05"
-  },
-  {
-    "date": "2026-12-20",
-    "artist": "The Island of Misfit Toys: 4th Annual Punk Holiday Show",
-    "venue": "the dlc at quarters",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/hlbdvetyznaffpkngklhelpl7a",
-    "date_created": "2026-12-02"
-  },
-  {
-    "date": "2026-12-20",
-    "artist": "Worship: The Darkest Night",
-    "venue": "church & state",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/jiwirbtwrvgz5pv7i2rwtxnqmu",
-    "date_created": "2026-11-21"
-  },
-  {
     "date": "2026-12-21",
     "artist": "Aces Employee Appreciation (CLOSED)",
     "venue": "aces high",
@@ -1174,6 +1126,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/erfkvwl6gbbwnicnk7c5vswq6y",
     "date_created": "2026-12-17"
+  },
+  {
+    "date": "2027-01-22",
+    "artist": "Dysregulation, Warm Veins, Hangxiety, & Vertigo Flowers",
+    "venue": "aces high",
+    "city": "slc",
+    "url": "https://aceshighsaloon.com/event/dysregulation-warm-veins-hangxiety-vertigo-flowers/",
+    "date_created": "2026-12-21"
   },
   {
     "date": "2027-01-22",
@@ -4304,6 +4264,14 @@
     "date_created": "2026-11-17"
   },
   {
+    "date": "2027-04-22",
+    "artist": "Yaotl Mictlan, Niveous, & Chasmlurk",
+    "venue": "aces high",
+    "city": "slc",
+    "url": "https://aceshighsaloon.com/event/yaotl-mictlan-niveous-chasmlurk/",
+    "date_created": "2026-12-21"
+  },
+  {
     "date": "2027-04-23",
     "artist": "Power Trip",
     "venue": "metro music hall - all ages",
@@ -5990,5 +5958,13 @@
     "city": "slc",
     "url": "https://www.eventliveus.com/event/10632/neumonic",
     "date_created": "2026-12-19"
+  },
+  {
+    "date": "2027-12-20",
+    "artist": "Worship: The Darkest Night",
+    "venue": "church & state",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/jiwirbtwrvgz5pv7i2rwtxnqmu",
+    "date_created": "2026-12-21"
   }
 ]
