@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-12-21",
-    "artist": "Aces Employee Appreciation (CLOSED)",
-    "venue": "aces high",
-    "city": "slc",
-    "url": "https://aceshighsaloon.com/event/aces-employee-appreciation-closed/",
-    "date_created": "2026-11-16"
-  },
-  {
-    "date": "2026-12-21",
-    "artist": "Lounge Night",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/syoswkwywvdpnclktlyrdrlz24",
-    "date_created": "2026-12-04"
-  },
-  {
-    "date": "2026-12-21",
-    "artist": "Misdemeanor",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/gfwlwqyr5be27ckkkh5y2tbbdu",
-    "date_created": "2026-11-03"
-  },
-  {
-    "date": "2026-12-21",
-    "artist": "Saturnalia",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/jou6hluvuvdhrjqfrg74qpfpfy",
-    "date_created": "2026-12-08"
-  },
-  {
-    "date": "2026-12-21",
-    "artist": "Worship: The Darkest Night",
-    "venue": "church & state",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/nvzwh5r6sjh7zfl7u2iytqjswe",
-    "date_created": "2026-11-21"
-  },
-  {
     "date": "2026-12-22",
     "artist": "A Magical Cirque Christmas",
     "venue": "eccles theater",
@@ -942,6 +902,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/25oroarn55chpkggatq5oi5pka",
     "date_created": "2026-10-02"
+  },
+  {
+    "date": "2027-01-16",
+    "artist": "J. Worra",
+    "venue": "soundwell",
+    "city": "slc",
+    "url": "https://www.eventliveus.com/event/10664/jworra",
+    "date_created": "2026-12-22"
   },
   {
     "date": "2027-01-16",
@@ -1942,6 +1910,14 @@
     "city": "slc",
     "url": "https://live-at-the-eccles.com/events/bianca-del-rio-2027",
     "date_created": "2026-11-18"
+  },
+  {
+    "date": "2027-02-08",
+    "artist": "Remo Drive",
+    "venue": "metro music hall - all ages",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/uvccqaequfdaderw2us3fgtyai",
+    "date_created": "2026-12-22"
   },
   {
     "date": "2027-02-08",
@@ -4089,6 +4065,14 @@
   },
   {
     "date": "2027-04-16",
+    "artist": "Tiedye Ky x Motifv: 2027 North American Tour",
+    "venue": "soundwell",
+    "city": "slc",
+    "url": "https://www.eventliveus.com/event/10666/tiedyekymotifv",
+    "date_created": "2026-12-22"
+  },
+  {
+    "date": "2027-04-16",
     "artist": "Tragic Black: Rozz Williams Memorial",
     "venue": "metro music hall - 21+",
     "city": "slc",
@@ -4942,6 +4926,14 @@
     "city": "slc",
     "url": "https://www.ticketmaster.com/john-michael-howell-the-poet-tour-salt-lake-city-utah-05-25-2027/event/1E006566C31460CA",
     "date_created": "2026-12-12"
+  },
+  {
+    "date": "2027-05-26",
+    "artist": "Danz CM",
+    "venue": "international bar",
+    "city": "slc",
+    "url": "https://www.24tix.com/events/vqo4l76gh5di7krhxmiuw77cja",
+    "date_created": "2026-12-22"
   },
   {
     "date": "2027-05-26",
