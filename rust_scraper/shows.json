@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-12-22",
-    "artist": "A Magical Cirque Christmas",
-    "venue": "eccles theater",
-    "city": "slc",
-    "url": "https://live-at-the-eccles.com/events/a-magical-cirque-christmas",
-    "date_created": "2026-07-14"
-  },
-  {
-    "date": "2026-12-22",
-    "artist": "DOOM LOUNGE",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/3qyr6j6vsjbojh55rc4u5xia4e",
-    "date_created": "2026-12-04"
-  },
-  {
-    "date": "2026-12-22",
-    "artist": "Graveyard Violet",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/57t6rg2u35csfpahi4zgup73eq",
-    "date_created": "2026-10-14"
-  },
-  {
     "date": "2026-12-23",
     "artist": "DJ Robbo Soul",
     "venue": "international bar",
@@ -273,6 +249,14 @@
   },
   {
     "date": "2026-12-31",
+    "artist": "New Years Eve Celebration",
+    "venue": "leatherheads sports bar",
+    "city": "draper",
+    "url": "https://www.24tix.com/events/dishb6cnsrfzlcanmonjb2pxmq",
+    "date_created": "2026-12-23"
+  },
+  {
+    "date": "2026-12-31",
     "artist": "New Years Eve Party",
     "venue": "international bar",
     "city": "slc",
@@ -366,6 +350,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/7v4ibil5vnbkjhsqjuxzii5t3a",
     "date_created": "2026-11-11"
+  },
+  {
+    "date": "2027-01-02",
+    "artist": "CHANNEL Z",
+    "venue": "leatherheads sports bar",
+    "city": "draper",
+    "url": "https://www.24tix.com/events/7kmstzzc3ngmjk34gzb2bqlpb4",
+    "date_created": "2026-12-23"
   },
   {
     "date": "2027-01-02",
@@ -672,6 +664,14 @@
     "date_created": "2026-12-15"
   },
   {
+    "date": "2027-01-09",
+    "artist": "The Spazmatics",
+    "venue": "leatherheads sports bar",
+    "city": "draper",
+    "url": "https://www.24tix.com/events/7p3cd6bgfnbahi4avk53qeie5e",
+    "date_created": "2026-12-23"
+  },
+  {
     "date": "2027-01-10",
     "artist": "Championship Men’s Free Skate / Awards",
     "venue": "maverik center",
@@ -838,6 +838,14 @@
     "city": "slc",
     "url": "https://www.ticketmaster.com/club-90s-presents-glee-night-18-salt-lake-city-utah-01-15-2027/event/1E006571C2C096CE",
     "date_created": "2026-11-20"
+  },
+  {
+    "date": "2027-01-15",
+    "artist": "Gene Farris",
+    "venue": "soundwell",
+    "city": "slc",
+    "url": "https://www.eventliveus.com/event/10667/genefarris",
+    "date_created": "2026-12-23"
   },
   {
     "date": "2027-01-15",
@@ -1406,6 +1414,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/xv4c64nb5jhhlcp2mnw445cmpu",
     "date_created": "2026-10-14"
+  },
+  {
+    "date": "2027-01-29",
+    "artist": "ROYALTY",
+    "venue": "the pearl on main",
+    "city": "midvale",
+    "url": "https://www.24tix.com/events/lvzlrqq66jdmzpoq6jqrzcivnu",
+    "date_created": "2026-12-23"
   },
   {
     "date": "2027-01-29",
@@ -2041,11 +2057,27 @@
   },
   {
     "date": "2027-02-12",
+    "artist": "Lesser Moose",
+    "venue": "the pearl on main",
+    "city": "midvale",
+    "url": "https://www.24tix.com/events/czpgjaz46vcu5odc3idavyawyy",
+    "date_created": "2026-12-23"
+  },
+  {
+    "date": "2027-02-12",
     "artist": "Stella Lefty: Long Way Home Tour",
     "venue": "the union",
     "city": "slc",
     "url": "https://theunioneventcenter.com/upcomingevents/stellalefty",
     "date_created": "2026-08-25"
+  },
+  {
+    "date": "2027-02-13",
+    "artist": "Galentine’s Gals",
+    "venue": "the pearl on main",
+    "city": "midvale",
+    "url": "https://www.24tix.com/events/utb32gph3jckbm3pemzglqmm6m",
+    "date_created": "2026-12-23"
   },
   {
     "date": "2027-02-13",
@@ -2414,6 +2446,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/qd7khkceinejlpwho3pzjtwx6q",
     "date_created": "2026-11-29"
+  },
+  {
+    "date": "2027-02-25",
+    "artist": "Runaway Fire",
+    "venue": "the pearl on main",
+    "city": "midvale",
+    "url": "https://www.24tix.com/events/dfsojuypinhofoqbpxeevicoqy",
+    "date_created": "2026-12-23"
   },
   {
     "date": "2027-02-26",
@@ -3022,6 +3062,14 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/y4gnvboxhzgm7kbxjxfmixbkqu",
     "date_created": "2026-10-28"
+  },
+  {
+    "date": "2027-03-12",
+    "artist": "Madame Savage",
+    "venue": "the pearl on main",
+    "city": "midvale",
+    "url": "https://www.24tix.com/events/pupqs4kuj5d3jno4ot3j3heeli",
+    "date_created": "2026-12-23"
   },
   {
     "date": "2027-03-12",
@@ -5537,6 +5585,14 @@
   },
   {
     "date": "2027-09-25",
+    "artist": "El Haragan y Compañia",
+    "venue": "soundwell",
+    "city": "slc",
+    "url": "https://www.eventliveus.com/event/10671/elharaganycompania",
+    "date_created": "2026-12-23"
+  },
+  {
+    "date": "2027-09-25",
     "artist": "Phora",
     "venue": "soundwell",
     "city": "slc",
@@ -5958,5 +6014,13 @@
     "city": "slc",
     "url": "https://www.24tix.com/events/jiwirbtwrvgz5pv7i2rwtxnqmu",
     "date_created": "2026-12-21"
+  },
+  {
+    "date": "2027-12-22",
+    "artist": "A Magical Cirque Christmas",
+    "venue": "eccles theater",
+    "city": "slc",
+    "url": "https://live-at-the-eccles.com/events/a-magical-cirque-christmas",
+    "date_created": "2026-12-23"
   }
 ]
