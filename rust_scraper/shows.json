@@ -1,45 +1,5 @@
 [
   {
-    "date": "2026-12-23",
-    "artist": "DJ Robbo Soul",
-    "venue": "international bar",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/3u77aneiwjenxk5fdkexhir7py",
-    "date_created": "2026-12-16"
-  },
-  {
-    "date": "2026-12-23",
-    "artist": "Ganymede",
-    "venue": "kilby court",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/4vpevsrhwrhxnlgmsiradwvmga",
-    "date_created": "2026-10-07"
-  },
-  {
-    "date": "2026-12-23",
-    "artist": "Head Portals",
-    "venue": "the urban lounge",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/zxcon5y45bfcdpy3a7psf3w2nm",
-    "date_created": "2026-11-29"
-  },
-  {
-    "date": "2026-12-23",
-    "artist": "Holidaze: A Holiday Comedy & Music Showcase",
-    "venue": "the dlc at quarters",
-    "city": "slc",
-    "url": "https://www.24tix.com/events/bftpaom3drb7foagg6nqayy32q",
-    "date_created": "2026-12-02"
-  },
-  {
-    "date": "2026-12-23",
-    "artist": "Rick Gerber",
-    "venue": "hog wallow",
-    "city": "cottonwood",
-    "url": "https://thehogwallow.com/music/live/rick-gerber1575.html",
-    "date_created": "2026-11-13"
-  },
-  {
     "date": "2026-12-24",
     "artist": "Christmas Eve (OPEN)",
     "venue": "aces high",
@@ -313,6 +273,14 @@
   },
   {
     "date": "2027-01-01",
+    "artist": "BENNY",
+    "venue": "soundwell",
+    "city": "slc",
+    "url": "https://www.eventliveus.com/event/10660/benny",
+    "date_created": "2026-12-24"
+  },
+  {
+    "date": "2027-01-01",
     "artist": "Golden Ticket 2027",
     "venue": "various locations in downtown slc",
     "city": "slc",
@@ -398,6 +366,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1632095/kettama-slc-nye-12-tickets",
     "date_created": "2026-09-30"
+  },
+  {
+    "date": "2027-01-02",
+    "artist": "Riddled With (The Last Show!)",
+    "venue": "liquid joes",
+    "city": "slc",
+    "url": "https://liquidjoes.ticketsauce.com/e/riddled-with-the-last-show",
+    "date_created": "2026-12-24"
   },
   {
     "date": "2027-01-02",
@@ -854,6 +830,14 @@
     "city": "slc",
     "url": "https://www.axs.com/events/1705093/ian-asher-tickets",
     "date_created": "2026-11-20"
+  },
+  {
+    "date": "2027-01-15",
+    "artist": "LOCAL MUSIC NIGHT",
+    "venue": "liquid joes",
+    "city": "slc",
+    "url": "https://liquidjoes.ticketsauce.com/e/local-music-night",
+    "date_created": "2026-12-24"
   },
   {
     "date": "2027-01-15",
